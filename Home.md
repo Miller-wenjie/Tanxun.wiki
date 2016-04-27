@@ -1,1 +1,1 @@
-Welcome to the Tanxun wiki!
+欢迎在Android路上同行的你!
